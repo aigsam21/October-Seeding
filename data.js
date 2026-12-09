@@ -1,3 +1,4 @@
+
 const DATA = {
   "owner": [
     ["강미경",123,139],
@@ -25,17 +26,18 @@ const DATA = {
     ["기타",2,2]
   ],
   "venn": {
-    "tiktokOnly": 325,
-    "bothOnly": 36,
-    "instagramOnly": 30,
-    "allThree": 2,
-    "tiktokOther": 0
+    "tiktokOnly":325,
+    "bothOnly":36,
+    "instagramOnly":30,
+    "allThree":2,
+    "tiktokOther":0
   },
   "level": [
-    ["Nano",304],
+    ["Nano",295],
     ["Micro",86],
-    ["Mid",2],
-    ["미확인",1]
+    ["Mid",7],
+    ["Macro",1],
+    ["미확인",4]
   ],
   "total": [393,438]
 };
